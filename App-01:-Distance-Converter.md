@@ -34,6 +34,7 @@ The Application should:
 *This was completed in Visual Studio which cannot display the relationships and therefore gets less marks (2) than the same diagram completed in Visual Paradigm.*
 ## Testing: Screen Shots (16 Marks)
 ![](https://github.com/MohammedAhmed1-cell/ConsoleApps15/blob/master/ConsoleAppProject/App01/Screenshot%202021-02-04%20at%2012.03.31.png)
+![](https://github.com/MohammedAhmed1-cell/ConsoleApps15/blob/master/ConsoleAppProject/App01/Screenshot%202021-02-04%20at%2012.20.38.png)
 ## Unit Testing (24 Marks)
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 
