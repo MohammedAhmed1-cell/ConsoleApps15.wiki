@@ -45,9 +45,9 @@ The Application should:
 |:---:|-----|------|------|------|------|
 | 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
 | 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | ok |
-| 03 | Feet to Miles | feet = 5280 | 1.0 |  | |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1.0 is 5280 | |
 | 04 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 |  | |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1.0 is 1608.34 | |
 | 06 | Miles to Metres | miles = 1.0 | 3218.69 |  | |
 | 07 | Metres to Miles | metres = 1609.34 | 1.0 |  | |
 | 08 | Miles to Metres | metres = 3218.69 | 2.0 |  | |
