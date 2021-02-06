@@ -51,8 +51,8 @@ The Application should:
 | 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | |
 | 07 | Metres to Miles | metres = 1609.34 | 1.0 |  | |
 | 08 | Miles to Metres | metres = 3218.69 | 2.0 |  | |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | |
 | 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | |
 | 12 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
 
