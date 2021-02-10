@@ -65,5 +65,5 @@ The Application should:
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. A useful extension would be that I have added some code, to make it easier to input the conversions that I want.
-2. 
+2. One improvement is that I could have used less code.
 
