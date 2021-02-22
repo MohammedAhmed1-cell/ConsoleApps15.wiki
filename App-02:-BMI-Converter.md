@@ -35,8 +35,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![](https://github.com/MohammedAhmed1-cell/ConsoleApps15/blob/master/ConsoleAppProject/App02/Screenshot%202021-02-13%20at%2016.33.43.png)
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+
+| Test | Height (metres) | Weight (kg) | BMI |
+| 1 | 1 | 75 | 75 (Obese class 3 / High risk |
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. One improvement is that I have used less code than the previous application.
