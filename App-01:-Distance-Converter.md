@@ -56,12 +56,6 @@ The Application should:
 | 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 | |
 | 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | |
 
-## Invalid Data
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. A useful extension would be that I have added some code, to make it easier to input the conversions that I want.
