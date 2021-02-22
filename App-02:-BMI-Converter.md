@@ -37,7 +37,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests (48 Marks)
 
 | Test | Height (metres) | Weight (kg) | BMI |
-|:---:|-----|------|------|------|------|
+|:---:|-----|------|------|
 | 1 | 1 | 75 | 75 (Obese class 3 / High risk |
 
 ## Evaluation (20 Marks)
