@@ -36,9 +36,38 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
 
+[Metric]
 | Test | Height (metres) | Weight (kg) | BMI |
 |:---:|-----|------|------|
-| 1 | 1 | 75 | 75 (Obese class 3 / High risk |
+| 01 | 1 | 75 | 75 (Obese class 3 / High risk) |
+| 02 | 1.1 | 76 | 62.8 (Obese class 3 / High risk) |
+| 03 | 1.2 | 77 | 53.4 (Obese class 3 / High risk |
+| 04 | 1.3 | 78 | 46.1 (Obese class 3 / High risk |
+| 05 | 1.4 | 79 | 40.3 (Obese class 3 / High risk |
+| 06 | 1.5 | 80 | 35.5 (Obese class 2 / High risk |
+| 07 | 1.6 | 81 | 31.6 (Obese class 1 / High risk |
+| 08 | 1.7 | 82 | 28.3 (Overweight / High risk) |
+| 09 | 1.8 | 83 | 25.6 (Overweight / Increased risk) |
+| 10 | 1.9 | 84 | 23.2 (Normal / Increased risk) |
+| 11 | 2.0 | 85 | 21.2 (Normal / Increased risk) |
+| 12 | 2.1 | 86 | 19.5 (Normal) |
+
+[Imperial]
+| Test | Height (inches) | Weight (Pounds) | BMI |
+|:---:|-----|------|------|
+| 01 | 70 | 100 | 14.3 (Overweight) |
+| 02 | 71 | 101 | 14 (Underweight) |
+| 03 | 72 | 102 | 13.8 (Underweight) |
+| 04 | 73 | 103 | 13.5 (Underweight) |
+| 05 | 74 | 104 | 13.3 (Underweight) |
+| 06 | 75 | 105 | 13.1 (Underweight) |
+| 07 | 76 | 112 | 13.6 (Underweight) |
+| 08 | 77 | 118 | 13.9 (Underweight) | 
+| 09 | 78 | 128 | 14.7 (Underweight) |
+| 10 | 79 | 132 | 14.8 (Underweight) |
+| 11 | 80 | 150 | 16.4 (Underweight) |
+| 12 | 81 | 200 | 21.4 (Normal) |
+
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
