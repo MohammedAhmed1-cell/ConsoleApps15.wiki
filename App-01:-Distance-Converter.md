@@ -43,8 +43,8 @@ The Application should:
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | ok |
+| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 |  |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 |  |
 | 03 | Feet to Miles | feet = 5280 | 1.0 | 5280 | |
 | 04 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | |
 | 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1608.34 | |
