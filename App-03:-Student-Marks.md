@@ -27,6 +27,9 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Results of Unit Testing/Black box (44 Marks)
 | Maximum | Minimum | Mean | Grade |
 |:---:|-----|------|------|
+| Biology: 99 | Biology: 20 | Biology: 58 | Lower second class |
+| Chemistry: 99 | Chemistry: 15 | Chemistry: 64 | Upper second class |
+| Physics: 99 | Physics: 10 | Physics: 67 | Upper second class | 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. An extension is that I have coded an error class so that when I make a mistake, the previous error clears and I can input the number again.
