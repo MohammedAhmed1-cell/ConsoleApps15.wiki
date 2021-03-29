@@ -23,6 +23,14 @@ The user can:-
 ### Black Box Testing
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | 
 |:---:|-----|------|------|------|
+| 1 | Post Message | "I love Visual Studio 2019" | Display all | Displayed "I love Visual Studio 2019" |
+| 2 | Post image | Filename: Mauritius.jpg, Caption: "Best island in the world" | Display all | Filename: Mauritius.jpg, Caption: "Best island in the world" | 
+| 3 | DisplayMenu All Posts | 3 | All post should be displayed | Posts were all displayed | 
+| 4 | Delete message | id: 1 | Should delete post number 1 | Post number 1 is deleted | 
+| 5 | Like post | id: 1 | Display all | 1 person liked this | 
+| 6 | Unlike post | id: 1 | Display all | 0 people have liked this |
+| 7 | Add comment | id: 1, Enter your comment: Love this post!!! | Display all | 1 comment(s). Love this post!!! |
+| 8 | Quit | enter number 7 | The terminal should stop | terminal has stopped |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
