@@ -39,6 +39,11 @@ The majority of the marks > 70% are for a simple working game.
 ## Final Software Design (20 Marks)
 *This must be reverse engineered after coding is completed*
 # Game Testing
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | 
+|:---:|-----|------|------|------|
+| 1 | Score | I moved to the coin and get 20 coins | +20 coins | +20 coins |
+| 2 | Directions | Moved left, right, up and down | I can go L, R, U and D with the direction keys | I can go L, R, U and D |
+
 ## Screen Shots (16 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
 ## Game Walkthrough (46 Marks awarded in Testing)
@@ -46,8 +51,4 @@ The majority of the marks > 70% are for a simple working game.
 *An live demonstration or video example of loosing the game*
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. A limitation would be that when ever my sprite touches the enemy it freezes in place so I can't move.
