@@ -39,6 +39,7 @@ The majority of the marks > 70% are for a simple working game.
 ## Final Software Design (20 Marks)
 *This must be reverse engineered after coding is completed*
 # Game Testing
+# Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | 
 |:---:|-----|------|------|------|
 | 1 | Score | I moved to the coin and get 20 coins | +20 coins | +20 coins |
